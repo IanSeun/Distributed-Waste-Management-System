@@ -3,7 +3,7 @@ info:
   title: DWMS Gateway - RBAC & Membership (Feature 16)
   version: 0.1.0
   contact:
-    name: IanSeun (IMP, feat/obj3/rbac)
+    name: Ian Seun (IMP, feat/obj3/rbac)
   description: |
     Role-based access control and tenant membership, served by the PS gateway.
     Feature 16, branch `feat/obj3/rbac`. Depends on Feature 12 (JWT login & refresh).
